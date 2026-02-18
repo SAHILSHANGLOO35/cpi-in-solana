@@ -1,0 +1,14 @@
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/serde-ea65bd6a11daca25.d: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/serde-6bf5280d9408b79b/out/private.rs
+
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/libserde-ea65bd6a11daca25.rlib: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/serde-6bf5280d9408b79b/out/private.rs
+
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/libserde-ea65bd6a11daca25.rmeta: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/serde-6bf5280d9408b79b/out/private.rs
+
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/serde-6bf5280d9408b79b/out/private.rs:
+
+# env-dep:OUT_DIR=/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/serde-6bf5280d9408b79b/out

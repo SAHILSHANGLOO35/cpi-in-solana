@@ -1,0 +1,14 @@
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/thiserror-8fd9a97d89e124a5.d: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/thiserror-e180c0a37db5cd0b/out/private.rs
+
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/libthiserror-8fd9a97d89e124a5.rlib: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/thiserror-e180c0a37db5cd0b/out/private.rs
+
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/deps/libthiserror-8fd9a97d89e124a5.rmeta: /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/thiserror-e180c0a37db5cd0b/out/private.rs
+
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/home/sahil_shangloo/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/thiserror-e180c0a37db5cd0b/out/private.rs:
+
+# env-dep:OUT_DIR=/home/sahil_shangloo/web3/rust/cpi-in-solana/target/debug/build/thiserror-e180c0a37db5cd0b/out
